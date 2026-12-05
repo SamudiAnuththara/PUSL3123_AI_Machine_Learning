@@ -1,0 +1,98 @@
+
+# ==========================================
+# PYTHON ENVIRONMENT
+# ==========================================
+
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# JUPYTER NOTEBOOK
+# ==========================================
+
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==========================================
+# DATASETS
+# ==========================================
+
+Dataset/train/
+Dataset/test/
+Dataset/*.zip
+Dataset/*.csv
+data/
+datasets/
+
+# CIFAR-10 downloaded dataset
+cifar-10-batches-py/
+cifar-10-python.tar.gz
+
+# ==========================================
+# TRAINED MODELS AND CHECKPOINTS
+# ==========================================
+
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.keras
+*.onnx
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# ==========================================
+# PYTHON TOOLS
+# ==========================================
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# WINDOWS
+# ==========================================
+
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# IDE
+# ==========================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================================
+# GENERATED TEMPORARY FILES
+# ==========================================
+
+.DS_Store
+*.bak
+*.old
