@@ -1,4 +1,0 @@
-Experiment,Params,Best Epoch,Final Train Acc (%),Best-Ep Train Acc (%),Best Val Acc (%),Test Acc (%),Gap: Final Train - Test (pp),Gap: Best-Ep Train - Test (pp),Final Train Loss,Best Val Loss,Test Loss,Macro F1,Time (s)
-Exp A: Baseline CNN,60362,9,88.45,82.65,71.98,71.2,17.25,11.45,0.334,0.8934,0.8971,0.7095,568.48
-Exp B: CNN + Dropout (0.5),60362,12,75.4,74.58,74.88,74.03,1.37,0.55,0.7013,0.7389,0.7565,0.7383,903.66
-Exp C: CNN + Data Augmentation,60362,15,71.36,71.36,74.24,74.22,-2.86,-2.86,0.8177,0.7417,0.7559,0.7415,939.0
