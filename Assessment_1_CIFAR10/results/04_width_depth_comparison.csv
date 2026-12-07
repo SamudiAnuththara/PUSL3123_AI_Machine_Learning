@@ -1,0 +1,7 @@
+Experiment,Group,Conv Layers,Trainable Layers,Trainable Params,MACs (M),Best Epoch,Best Val Acc (%),Final Val Acc (%),Final Train Acc (%),Final Train Loss,Best Val Loss,Train-Val Gap (pp),Total Time (s)
+"W1: Narrow [16, 32]",Width,2,3,25578,1.64,12,69.2,69.2,76.68,0.6734,0.9272,7.48,101.02
+"W2: Medium [32, 64]",Width,2,3,60362,5.64,9,71.98,71.16,85.43,0.4135,0.8934,14.27,264.44
+"W3: Wide [64, 128]",Width,2,3,157578,20.73,4,71.74,70.08,90.29,0.2725,0.8501,20.21,654.65
+D1: Shallow 1-Conv [32],Depth,1,2,82826,0.97,7,66.06,65.3,77.23,0.6612,1.0257,11.93,128.95
+"D2: Deep 3-Conv [32,64,128]",Depth,3,4,113738,10.34,8,74.22,73.4,92.41,0.2138,0.8093,19.01,367.18
+"D3: Deeper 4-Conv [32,64,128,256]",Depth,4,5,398666,15.05,6,76.66,75.06,96.14,0.1118,0.7588,21.08,450.94
